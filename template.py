@@ -13,7 +13,7 @@ list_of_file = [
     "src/pipeline/training.py",
     "src/pipeline/prediction.py",
     "src/logger/logging.py",
-    "src/exception/exception",
+    "src/exception/exception.py",
     "src/utils.py",
     "tests/unit/__init__.py",
     "tests/integration/__init__.py",
